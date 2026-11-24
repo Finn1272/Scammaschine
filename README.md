@@ -35,6 +35,11 @@
 <td><a href="#261109"> 09.November 2026</a></td>
 <td><a href="#261110"> 10.November 2026</a></td>
 <td><a href="#261116"> 16.November 2026</a></td>
+</tr>
+</tr>
+<td><a href="#261117"> 17.November 2026</a></td>
+<td><a href="#261123"> 23.November 2026</a></td>
+<td><a href="#261124"> 24.November 2026</a></td>
  </table>
 
 
@@ -121,6 +126,13 @@ Das Problem wurde behoben. Wir haben erfolgreich das abwechselnde Leuchten der L
 ## <h2 id="261116"> 16.November 2026 </h2>
 
 Finn und Frieda haben angefangen das Proof of Concept zu bauen, sodass zwei Schrittmotoren mit einem Numberpad zu Bedienen mit zwei Relays.
-## <h2 id="261117"> 117.November 2026 </h2>
+## <h2 id="261117"> 17.November 2026 </h2>
 
 Finn hat das Proof of concept weitergebaut und fast fertig gestellt. Frieda war and diesem Tage krank und konnte deswegen nicht mitarbeiten. 
+
+## <h2 id="261123"> 23.November 2026 </h2>
+
+Das Team hat daran gearbeitet, wie man zwei Arduinos miteinander verbindet. 
+## <h2 id="261124"> 24.November 2026 </h2> 
+
+Wir haben daran gearbeitet wie man ein LCD-Display in das Projekt mit einbaut. 
