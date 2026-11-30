@@ -41,7 +41,10 @@ Als erstes Unterprojekt haben wir eine Konstruktion mit Relais, LEDs und Eingabe
 <details>
 <summary> Hardware</summary>
 
-#### **
+#### Das Projekt umfasst zwei Motoren, welche mit zwei Spulen verbunden sind, welche wiederum über eine Kupplung verbunden sind. Diese Spulen haben die jeweiligen Produkte in den Zwischenräumen. Wenn die Spulen sich drehen, werden die Waren ausgegeben. Um die Maschine zu aktivieren, Drückt man in das Tastenfeld eine bestimmte Kombination ein. 
+
+# Das Eingabefeld: 
+
  
  
 </details>
