@@ -40,6 +40,8 @@
 <td><a href="#261117"> 17.November 2026</a></td>
 <td><a href="#261123"> 23.November 2026</a></td>
 <td><a href="#261124"> 24.November 2026</a></td>
+<td><a href="#261130"> 24.November 2026</a></td>
+
  </table>
 
 
@@ -135,4 +137,8 @@ Finn hat das Proof of concept weitergebaut und fast fertig gestellt. Frieda war 
 Das Team hat daran gearbeitet, wie man zwei Arduinos miteinander verbindet. 
 ## <h2 id="261124"> 24.November 2026 </h2> 
 
-Wir haben daran gearbeitet wie man ein LCD-Display in das Projekt mit einbaut. 
+Wir haben daran gearbeitet wie man ein LCD-Display in das Projekt mit einbaut. Frida hat das LCD-Display verlötet, sodass es mit dem Prototypen verbunden werden kann. 
+
+## <h2 id="261130"> 30. November 2026 </h2>
+
+Das Team hat sich aufgeteilt. Frida hat den Code des Prototypen weiterentwickelt und Finn hat an der Projektseite und am Read-Me geschrieben.
