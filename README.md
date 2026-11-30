@@ -40,7 +40,7 @@
 <td><a href="#261117"> 17.November 2026</a></td>
 <td><a href="#261123"> 23.November 2026</a></td>
 <td><a href="#261124"> 24.November 2026</a></td>
-<td><a href="#261130"> 24.November 2026</a></td>
+<td><a href="#261130"> 30.November 2026</a></td>
 
  </table>
 
