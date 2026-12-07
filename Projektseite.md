@@ -59,9 +59,12 @@ Die Relais werden verwendet, um die Motoren zu Steuern sodass sie schalten, wenn
 <img width="500" height="261" alt="relais" src="https://github.com/user-attachments/assets/7bed3176-cd9c-44e3-9d9e-a035640e5230" />
 
 Der NO-Port ist der Port der Normalerweise geöffnet ist, deswegen NO für normally Open. Dieser ist mit den Schrittmotoren verbunden, welche sich bewegen wenn ein Signal vom Arduino kommt. Der NC-Port ist der normally closed Port, der wenn kein Signal kommt eine verbundene LED-Lampe mit Strom versorgt. Dieses Prinzip wird für unsere Erfindung zwei mal gebaut.
-# Die zwei verbunden Arduinos: 
-Steuernder Arduino:
-Ausführender Arudino:
+# Die zwei verbunden Arduinos:
+Die Arduinos sind miteinander über die Ports TX1 und RX0 und über den Ground verbunden. Das heißt TX in RX und RX in TX. 
+
+Steuernder Arduino: Der steuernde Arduino ist der Arduino, der die Signale erhält und an den Ausführenden Arduino weitergibt. Mit diesem Arduino ist das Eingabefeld verbunden sowie mit dem anderen Arduino. 
+
+Ausführender Arudino: Der ausführende Arduino ist der Arduino, der Das Signal vom steuernden Arduino erhält und an die Relais weitergibt. 
  
  
 </details>
