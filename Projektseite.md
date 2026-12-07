@@ -56,7 +56,7 @@ Die Codes bzw. die Tastenkombinationen werden an den steuernden Arduino gesendet
 # Die Relais: 
 Die Relais werden verwendet, um die Motoren zu Steuern sodass sie schalten, wenn ein Signal kommt vom Arduino bzw. wenn kein Signal vom Arduino kommt. 
 <img width="500" height="261" alt="relais" src="https://github.com/user-attachments/assets/7bed3176-cd9c-44e3-9d9e-a035640e5230" />
-
+Der NO-Port ist der Port der Normalerweise geöffnet ist, deswegen NO für normally Open. Dieser ist mit den Schrittmotoren verbunden, welche sich bewegen wenn ein Signal vom Arduino kommt. Der NC-Port ist der normally closed Port, der wenn kein Signal kommt eine verbundene LED-Lampe mit Strom versorgt. Dieses Prinzip wird für unsere Erfindung zwei mal gebaut.
 # Die zwei verbunden Arduinos: 
 Steuernder Arduino:
 Ausführender Arudino:
