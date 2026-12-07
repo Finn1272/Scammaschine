@@ -43,7 +43,8 @@ Als erstes Unterprojekt haben wir eine Konstruktion mit Relais, LEDs und Eingabe
 
 #### Das Projekt umfasst zwei Motoren, welche mit zwei Spulen verbunden sind, welche wiederum über eine Kupplung verbunden sind. Diese Spulen haben die jeweiligen Produkte in den Zwischenräumen. Wenn die Spulen sich drehen, werden die Waren ausgegeben. Um die Maschine zu aktivieren, Drückt man in das Tastenfeld eine bestimmte Kombination ein. 
 
-# Das Eingabefeld: Das Eingabefeld besteht aus 16 Tasten:
+# Das Eingabefeld: 
+Das Eingabefeld besteht aus 16 Tasten:
                                                           1,2,3,A
                                                           4,5,6,B
                                                           7,8,9,C
@@ -52,8 +53,8 @@ Als erstes Unterprojekt haben wir eine Konstruktion mit Relais, LEDs und Eingabe
 Der Stern wird Hierbei als Bestätigen Knopf gedrückt, weil man den eingegeben Code nicht genau auslesen kann, denn die Tasten könnten durch leichte Wackelkontakte doppelt ausgelesen werden und man weiß nicht, ob der eingegebene Code richtig war oder nicht. Um dieses Problem zu beheben wurde sich dafür entschieden, einen bestätigen Knopf einzubauen, in dem Fall der Stern, und ein LCD-Display ,welches den eingegebenen Code anzeigt.
 Das Tastenfeld ist an einem Arduino angeschlossen, welcher mit einem Zweiten Arduino verbunden ist (weiteres zu den verbundenen Arduinos unten).
 Die Codes bzw. die Tastenkombinationen werden an den steuernden Arduino gesendet und an den 
-# Das LCD-Display: 
-# Die Relais:
+# Die Relais: 
+Die Relais werden verwendet, um die Motoren zu Steuern sodass sie schalten, wenn ein Signal kommt vom Arduino bzw. wenn kein Signal vom Arduino kommt. 
 # Die zwei verbunden Arduinos: 
 Steuernder Arduino:
 Ausführender Arudino:
