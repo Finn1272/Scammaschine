@@ -55,6 +55,8 @@ Das Tastenfeld ist an einem Arduino angeschlossen, welcher mit einem Zweiten Ard
 Die Codes bzw. die Tastenkombinationen werden an den steuernden Arduino gesendet und an den 
 # Die Relais: 
 Die Relais werden verwendet, um die Motoren zu Steuern sodass sie schalten, wenn ein Signal kommt vom Arduino bzw. wenn kein Signal vom Arduino kommt. 
+<img width="500" height="261" alt="relais" src="https://github.com/user-attachments/assets/7bed3176-cd9c-44e3-9d9e-a035640e5230" />
+
 # Die zwei verbunden Arduinos: 
 Steuernder Arduino:
 Ausführender Arudino:
