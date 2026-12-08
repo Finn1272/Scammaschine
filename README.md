@@ -149,5 +149,5 @@ Finn hat weiter an der Projektseite gearbeitet und Frida hat am Code der Erfindu
 
 ## <h2 id="261208"> 8. Dezember 2026 </h2> 
 
-Frida hat an dem Problem weitergearbeitet 
+Frida hat an dem Problem weitergearbeitet und wurde gelöst, idem wir die Stromversorgung überarbeitet haben, weil das eine Relais nicht mit dem Strom richtig verbunden war. 
 
