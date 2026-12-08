@@ -142,3 +142,12 @@ Wir haben daran gearbeitet wie man ein LCD-Display in das Projekt mit einbaut. F
 ## <h2 id="261130"> 30. November 2026 </h2>
 
 Das Team hat sich aufgeteilt. Frida hat den Code des Prototypen weiterentwickelt und Finn hat an der Projektseite und am Read-Me geschrieben.
+
+## <h2 id="261207"> 7.Dezember 2026 </h2> 
+
+Finn hat weiter an der Projektseite gearbeitet und Frida hat am Code der Erfindung weitergearbeitet. Die Projektseite ist fast fertig sowie das Projekt. Das Team hatte ein Problem, welches die Verbindung der Arduinos betrifft. Das Problem umfasst das Signal, welches nicht weitergeleitet wurde.
+
+## <h2 id="261208"> 8. Dezember 2026 </h2> 
+
+Frida hat an dem Problem weitergearbeitet 
+
