@@ -43,9 +43,8 @@
 <td><a href="#261130"> 30.November 2026</a></td>
 <td><a href="#261207"> 07.Dezember 2026</a></td>
 <td><a href="#261208"> 08.Dezember 2026</a></td>
-</tr>
-</tr>
 <td><a href="#261215"> 15.Dezember 2026</a></td>
+
  </table>
 
 
@@ -154,4 +153,10 @@ Finn hat weiter an der Projektseite gearbeitet und Frida hat am Code der Erfindu
 ## <h2 id="261208"> 8. Dezember 2026 </h2> 
 
 Frida hat an dem Problem weitergearbeitet und wurde gelöst, indem wir die Stromversorgung überarbeitet haben, weil das eine Relais nicht mit dem Strom richtig verbunden war. 
+
+## <h2 id="261215"> 15. Dezember 2026 </h2> 
+
+Wir haben weiter an dem Problem gearbeitet, dass die Motoren noch nicht schalten durch die Relais. Deshalb haben wir die Motoren erstmal versucht alleine zu schalten. Danach konnten wir beide zwei Motoren und Relais so verbinden, dass die Motoren sich unterschiedlich bewegen und mit einem Relais geschaltet werden. 
+
+
 
