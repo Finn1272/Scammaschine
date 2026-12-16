@@ -52,7 +52,7 @@ Das Eingabefeld besteht aus 16 Tasten:
 
 Der Stern wird hierbei als Bestätigungstaste gedrückt, weil man den eingegebenen Code nicht genau auslesen kann: Die Tasten könnten durch leichte Wackelkontakte doppelt ausgelesen werden, und man weiß nicht, ob der eingegebene Code richtig war oder nicht. Um dieses Problem zu beheben, haben wir uns entschieden, eine Bestätigungstaste einzubauen, in diesem Fall den Stern, und ein LCD-Display, das den eingegebenen Code anzeigt.
 Das Tastenfeld ist an einen Arduino angeschlossen, der mit einem zweiten Arduino verbunden ist (weiteres zu den verbundenen Arduinos unten).
-Die Codes bzw. die Tastenkombinationen werden an den steuernden Arduino gesendet und an den 
+Die Codes bzw. die Tastenkombinationen werden an den steuernden Arduino gesendet und an den ausführenden Arduino weitergeleitet, welcher dann den Befehl ausführt.
 # Die Relais: 
 Die Relais werden verwendet, um die Motoren zu steuern, sodass sie schalten, wenn ein Signal vom Arduino kommt bzw. wenn kein Signal vom Arduino kommt. 
 
