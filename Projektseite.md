@@ -117,7 +117,7 @@ Wir haben die Arbeit oft aufgeteilt: Frida hat sich mehr um die Programmierung u
 <details>
 <summary> Fazit</summary>
 
-Insgesamt sind wir mit unserem Projekt zufrieden. Wir haben viel über Arduino, Relais, Schrittmotoren und die Verbindung von Hardware und Software gelernt. Auch wenn nicht alles auf Anhieb geklappt hat, haben wir am Ende einen funktionierenden Prototyp gebaut, bei dem man über das Tastenfeld einen Code eingibt und die Motoren die Spiralen drehen. Als Nächstes möchten wir [hier ergänzen, z. B. das Gehäuse fertigbauen und die Snacks einfüllen].
+Insgesamt sind wir mit unserem Projekt zufrieden. Wir haben viel über Arduino, Relais, Schrittmotoren und die Verbindung von Hardware und Software gelernt. Auch wenn nicht alles auf Anhieb geklappt hat, haben wir am Ende einen funktionierenden Prototyp gebaut, bei dem man über das Tastenfeld einen Code eingibt und die Motoren die Spiralen drehen. Als Nächstes möchten wir z. B. das Gehäuse fertigbauen und die Snacks einfüllen.
 
 </details>
 
