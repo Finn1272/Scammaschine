@@ -52,7 +52,7 @@ Das Eingabefeld besteht aus 16 Tasten:
 
 Der Stern wird hierbei als Bestätigungstaste gedrückt, weil man den eingegebenen Code nicht genau auslesen kann: Die Tasten könnten durch leichte Wackelkontakte doppelt ausgelesen werden, und man weiß nicht, ob der eingegebene Code richtig war oder nicht. Um dieses Problem zu beheben, haben wir uns entschieden, eine Bestätigungstaste einzubauen, in diesem Fall den Stern, und ein LCD-Display, das den eingegebenen Code anzeigt.
 Das Tastenfeld ist an einen Arduino angeschlossen, der mit einem zweiten Arduino verbunden ist (weiteres zu den verbundenen Arduinos unten).
-Die Codes bzw. die Tastenkombinationen werden an den steuernden Arduino gesendet und an den ausführenden Arduino weitergeleitet, welcher dann den Befehl ausführt.
+Die Codes bzw. die Tastenkombinationen werden an den steuernden Arduino gesendet und an den 
 # Die Relais: 
 Die Relais werden verwendet, um die Motoren zu steuern, sodass sie schalten, wenn ein Signal vom Arduino kommt bzw. wenn kein Signal vom Arduino kommt. 
 
@@ -78,6 +78,48 @@ Ausführender Arduino: Der ausführende Arduino ist der Arduino, der das Signal 
 </details>
 
 ## <a name="2"></a>Reflexion 
+<details>
+<summary> Projektverlauf</summary>
+
+Am Anfang wollten wir eine Slot-Maschine wie im Casino bauen. Nach einer Woche haben wir aber gemerkt, dass wir die Mechanik dafür in der Zeit nicht umsetzen können. Deshalb haben wir uns Ende August für einen Verkaufsautomaten entschieden. Im Nachhinein war das die richtige Entscheidung, weil wir dadurch ein Ziel hatten, das wir auch wirklich erreichen konnten. Danach haben wir zuerst recherchiert, welche Bauteile wir brauchen und was sie kosten, und dann Schritt für Schritt kleine Teilprojekte gebaut: zuerst den Taster, dann das Relais mit den LEDs, dann das Tastenfeld und zum Schluss die Motoren und die zwei verbundenen Arduinos.
+
+</details>
+
+<details>
+<summary> Probleme und Lösungen</summary>
+
+Während des Projekts sind wir auf viele Probleme gestoßen, die wir vorher nicht erwartet hatten:
+- Die Schrittmotoren brauchen mehr Strom, als der Arduino liefern kann. Mit dem Tipp von Herrn Buhl haben wir ein Netzteil für LED-Lampen verwendet.
+- Die Kupplung passte nicht zwischen Motor und Spirale. Das haben wir mit einem 3D-gedruckten Übersetzungsteil gelöst.
+- Beim Tastenfeld wurden Tasten durch Wackelkontakte doppelt gelesen. Deshalb gibt es jetzt die Stern-Taste zum Bestätigen und ein LCD-Display, das den eingegebenen Code anzeigt.
+- Zwischen den beiden Arduinos kam lange kein Signal an, und die Relais haben die Motoren nicht geschaltet. Am Ende lag es an der Stromversorgung eines Relais. Geholfen hat uns, die Bauteile einzeln zu testen, statt immer alles zusammen.
+
+Daraus haben wir gelernt, dass man Fehler am schnellsten findet, wenn man ein großes Problem in kleine Teile zerlegt.
+
+</details>
+
+<details>
+<summary> Zusammenarbeit</summary>
+
+Wir haben die Arbeit oft aufgeteilt: Frida hat sich mehr um die Programmierung und das Löten gekümmert, Finn mehr um die Projektseite, die Dokumentation und den Aufbau. Das hat gut funktioniert, weil jeder an seinem Teil weiterarbeiten konnte, auch wenn einer von uns mal gefehlt hat. Manchmal hätten wir uns aber besser absprechen müssen, damit beide wissen, wie der aktuelle Stand im Code und in der Verkabelung ist.
+
+</details>
+
+<details>
+<summary> Was wir beim nächsten Mal anders machen würden</summary>
+
+- Bauteile früher bestellen, weil wir am Anfang einige Wochen ohne die richtigen Teile arbeiten mussten.
+- Mehr Zeit für die Fehlersuche einplanen, denn die hat fast immer länger gedauert als gedacht.
+- Das Arbeitstagebuch und den Code regelmäßiger auf GitHub hochladen.
+
+</details>
+
+<details>
+<summary> Fazit</summary>
+
+Insgesamt sind wir mit unserem Projekt zufrieden. Wir haben viel über Arduino, Relais, Schrittmotoren und die Verbindung von Hardware und Software gelernt. Auch wenn nicht alles auf Anhieb geklappt hat, haben wir am Ende einen funktionierenden Prototyp gebaut, bei dem man über das Tastenfeld einen Code eingibt und die Motoren die Spiralen drehen. Als Nächstes möchten wir [hier ergänzen, z. B. das Gehäuse fertigbauen und die Snacks einfüllen].
+
+</details>
 
 
 
