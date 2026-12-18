@@ -72,7 +72,26 @@ Ausführender Arduino: Der ausführende Arduino ist der Arduino, der das Signal 
 <details>
 <summary> Software</summary>
 
-#### **
+# Verwendete Software
+- Arduino IDE zum Schreiben, Bearbeiten und Hochladen der Programme.
+- Programmiersprache: C/C++ (Arduino).
+- Bibliothek Stepper.h zur Ansteuerung der Schrittmotoren.
+# Programmierung des ersten Arduinos (Tastenfeld)
+- Auslesen der Tasteneingaben über das 4×4-Matrix-Tastenfeld.
+- Speichern der eingegebenen Zeichen.
+- * dient zur Bestätigung und Übertragung der Eingabe.
+- Übertragung des fertigen Befehls an den zweiten Arduino.
+# Serielle Kommunikation
+- Verbindung der beiden Arduinos über die serielle Schnittstelle (TX/RX).
+- Übertragung der Befehle mit einer Baudrate von 9600 Baud.
+- Der zweite Arduino empfängt und verarbeitet die gesendeten Zeichenfolgen.
+- Beispielbefehle: A2 und B1.
+# Programmierung des zweiten Arduinos (Motoren und Relais)
+- Auswertung der empfangenen Befehle.
+- Zuordnung der Befehle zu den jeweiligen Schrittmotoren.
+- Ansteuerung der Relais zur Steuerung der angeschlossenen Verbraucher.
+- Festlegung der Drehrichtung, Drehgeschwindigkeit und Schrittanzahl der Motoren.
+- Rücksetzen der Relais nach Ausführung des jeweiligen Befehls.
  
  
 </details>
