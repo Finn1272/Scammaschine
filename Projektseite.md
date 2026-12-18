@@ -79,7 +79,7 @@ Ausführender Arduino: Der ausführende Arduino ist der Arduino, der das Signal 
 # Programmierung des ersten Arduinos (Tastenfeld)
 - Auslesen der Tasteneingaben über das 4×4-Matrix-Tastenfeld.
 - Speichern der eingegebenen Zeichen.
-- * dient zur Bestätigung und Übertragung der Eingabe.
+- Stern auf dem Eingabepad dient zur Bestätigung und Übertragung der Eingabe.
 - Übertragung des fertigen Befehls an den zweiten Arduino.
 # Serielle Kommunikation
 - Verbindung der beiden Arduinos über die serielle Schnittstelle (TX/RX).
